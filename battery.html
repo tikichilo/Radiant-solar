@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Radiant Solar Energy Zambia - Advanced Solar EPC Solutions</title>
+  <meta name="description" content="Radiant Solar Energy Zambia delivers cutting-edge solar PV systems, from residential to utility-scale, with integrated energy storage and maintenance support." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+   <link rel="stylesheet" href="productcard.css">
+</head>
+<body>
+
+<div class="nav-content">
+  <a href="#" class="logo">
+    <div class="logo-icon">RS</div>
+    <div class="logo-text">
+      <h1>Radiant Solar</h1>
+      <div class="logo-subtitle">Energy Zambia</div>
+    </div>
+  </a>
+
+  <!-- Hamburger Button -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul class="nav-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li class="nav-item dropdown">
+      <a href="#products" class="nav-link dropdown-toggle" id="productsDropdown" role="button">
+        Products
+      </a>
+      <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+        <li><a href="solar.html">Solar</a></li>
+        <li><a href="inverters.html">Inverters</a></li>
+        <li><a href="Battery.html">Batteries</a></li>
+      </ul>
+    </li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li>
+      <a href="#contact" class="btn-primary">
+        <span class="material-icons">phone</span>
+        Get Quote
+      </a>
+    </li>
+  </ul>
+</div>
+
+<!-- ===== Radiant Solar Batteries Section ===== -->
+<section class="products">
+  <h2 class="section-title">Radiant Solar Batteries</h2>
+  
+  <!-- Intro Text -->
+  <p class="product-intro">
+    Solar MD Advanced Lithium-Ion Batteries<br>
+    We provide our clients and installers with high-end Lithium-Ion batteries. 
+    We only stock top brands that have stood the test of time and carry strong warranties.
+  </p>
+
+  <div class="product-grid">
+    <!-- Product Card -->
+    <div class="product-card">
+      <h3 class="product-name">Solar MD 8.3 kWh Battery</h3>
+      <span class="capacity">8.3 kWh</span>
+      <p class="price">ZMW 11,500</p>
+      <p class="warranty">10 Year Warranty</p>
+      <a href="#contact" class="purchase-btn">Purchase</a>
+    </div>
+
+    <div class="product-card">
+      <h3 class="product-name">Solar MD 14.3 kWh Battery</h3>
+      <span class="capacity">14.3 kWh</span>
+      <p class="price">ZMW 19,000</p>
+      <p class="warranty">10 Year Warranty</p>
+      <a href="#contact" class="purchase-btn">Purchase</a>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer id="contact">
+  <div class="container">
+
+    <h2>Get In Touch:</h2>
+
+    <!-- Top Footer Section -->
+    <div class="grid grid-3">
+      <!-- Company Info -->
+      <div class="card">
+        <h3>Company Information</h3>
+        <p><strong>Radiant Solar Energy Zambia</strong></p>
+        <p>House No. 8, Maina Soko, Nottie Broad, Livingstone, Zambia</p>
+        <p><strong>Opening Hours:</strong><br>
+          Monday – Friday: 09:00 – 17:00 hrs
+        </p>
+
+        <p><strong>Director: Moses Iluki Sililo</strong><br>
+          Email: <a href="mailto:eradiantsolar@gmail.com">eradiantsolar@gmail.com</a><br>
+          Phone: <a href="tel:+260972009763">+260 972 009 763</a>
+        </p>
+
+        <p><strong>Managing Partner: Harrison Mwewa Kashimu</strong><br>
+          Email: <a href="mailto:radiantsolarenergy@outlook.com">radiantsolarenergy@outlook.com</a><br>
+          Phone: <a href="tel:+260950797505">+260 950 797 505</a>
+        </p>
+      </div>
+
+      <!-- Quick Navigation -->
+      <nav class="card footer-nav" aria-label="Footer Quick Links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="inverters.html">Inverters</a></li>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- Keep this a normal link (not a big button) to avoid a “tall” footer -->
+          <li><a href="#contact">Get Quote</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contact Form -->
+      <div class="contact-form card">
+        <h3>Send Us a Message</h3>
+        <form action="send-message.php" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+260 97 000 0000" required>
+            </div>
+          </div>
+
+          <div class="radio-group">
+            <p>Inquiry Type:</p>
+            <div class="radio-options">
+              <label><input type="radio" name="inquiryType" value="Residential Installation" required> Residential</label>
+              <label><input type="radio" name="inquiryType" value="Commercial Installation"> Commercial</label>
+              <label><input type="radio" name="inquiryType" value="Stock/Equipment Purchase"> Stock/Equipment</label>
+            </div>
+          </div>
+
+          <div class="message-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here..." rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <span class="material-icons">send</span> Submit
+          </button>
+        </form>
+
+        <!-- Social Media Icons -->
+        <div class="footer-social" aria-label="Social media">
+          <!-- Replace # with your real profile URLs -->
+          <a href="#" target="_blank" rel="noopener" aria-label="Facebook">
+            <span class="material-icons">thumb_up</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="Instagram">
+            <span class="material-icons">photo_camera</span>
+          </a>
+          <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <span class="material-icons">business_center</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Info -->
+    <div class="footer-info">
+      <p>&copy; 2025 <strong>Radiant Solar Energy Zambia</strong>. All rights reserved.</p>
+      <p class="footer-note">Powering Zambia's sustainable energy future through advanced solar solutions.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+</body>
+</html>
